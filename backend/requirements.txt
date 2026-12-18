@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+pwdlib[argon2]
+PyJWT
+python-dotenv
+resend
