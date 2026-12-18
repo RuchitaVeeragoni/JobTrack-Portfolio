@@ -22,20 +22,17 @@ JobTrack provides a centralized dashboard where users can track application stat
 ### 1. Dashboard Overview
 ![Dashboard](screenshots/01-dashboard.png)
 
-### 2. Analytics
-![Analytics](screenshots/02-analytics.png)
+### 2. Success Rate
+![Success Rate](screenshots/02-successrate.png)
 
-### 3. My Applications
-![Applications](screenshots/03-applications.png)
+### 3. Total Applications
+![Total Applications](screenshots/03-totalapplications.png)
 
-### 4. Add / Edit Application
-![Add Edit Application](screenshots/04-add-edit.png)
+### 4. Analytics
+![Analytics](screenshots/04-analytics.png)
 
-### 5. Interview Calendar
-![Interview Calendar](screenshots/05-interviews.png)
-
-### 6. Login and Signup
-![Login and Signup](screenshots/06-login.png)
+### 5. Login and Signup
+![Login and Signup](screenshots/05-login.png)
 
 ## Technologies Used
 
