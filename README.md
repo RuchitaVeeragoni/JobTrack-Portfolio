@@ -19,7 +19,7 @@ JobTrack provides a centralized dashboard where users can track application stat
 
 ## Screenshots
 
-### 1. Dashboard Overview
+### 1. Dashboard
 ![Dashboard](screenshots/01-dashboard.png)
 
 ### 2. Success Rate
