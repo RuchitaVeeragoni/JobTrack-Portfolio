@@ -17,6 +17,26 @@ JobTrack provides a centralized dashboard where users can track application stat
 - **Dark Mode:** Switch between light and dark themes.
 - **Data Privacy:** Keep each user's job applications separate.
 
+## Screenshots
+
+### 1. Dashboard Overview
+![Dashboard](screenshots/01-dashboard.png)
+
+### 2. Analytics
+![Analytics](screenshots/02-analytics.png)
+
+### 3. My Applications
+![Applications](screenshots/03-applications.png)
+
+### 4. Add / Edit Application
+![Add Edit Application](screenshots/04-add-edit.png)
+
+### 5. Interview Calendar
+![Interview Calendar](screenshots/05-interviews.png)
+
+### 6. Login and Signup
+![Login and Signup](screenshots/06-login.png)
+
 ## Technologies Used
 
 ### Frontend
