@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from 'react'
 import './App.css'
+
 import {
   PieChart,
   Pie,
@@ -14,6 +15,9 @@ import {
   YAxis,
   CartesianGrid
 } from 'recharts'
+
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 
 const companyDomains = {
   microsoft: 'microsoft.com',
@@ -87,7 +91,7 @@ async function handleAuth(e) {
 
   try {
     const response = await fetch(
-      `http://127.0.0.1:8000/auth/${endpoint}`,
+      `${API_BASE_URL}/auth/${endpoint}`,
       {
         method: 'POST',
         headers: {
@@ -140,7 +144,7 @@ async function handleResetPassword(e) {
 
   try {
     const response = await fetch(
-      'http://127.0.0.1:8000/auth/reset-password',
+      `${API_BASE_URL}/auth/reset-password`,
       {
         method: 'POST',
         headers: {
@@ -195,7 +199,7 @@ async function handleResetPassword(e) {
     try {
       
 const response = await fetch(
-  'http://127.0.0.1:8000/applications',
+  `${API_BASE_URL}/applications`,
   {
     headers: {
       Authorization: `Bearer ${token}`
@@ -267,8 +271,8 @@ useEffect(() => {
 
     try {
       const url = editingId
-        ? `http://127.0.0.1:8000/applications/${editingId}`
-        : 'http://127.0.0.1:8000/applications'
+        ? `${API_BASE_URL}/applications/${editingId}`
+        : `${API_BASE_URL}/applications`
 
       const response = await fetch(url, {
         method: editingId ? 'PUT' : 'POST',
@@ -311,7 +315,7 @@ useEffect(() => {
   async function updateStatus(job, newStatus) {
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/applications/${job.id}`,
+        `${API_BASE_URL}/applications/${job.id}`,
         {
           method: 'PUT',
           headers: {
@@ -352,7 +356,7 @@ useEffect(() => {
     try {
       
     const response = await fetch(
-   `http://127.0.0.1:8000/applications/${id}`,
+   `${API_BASE_URL}/applications/${id}`,
    {
     method: 'DELETE',
     headers: {

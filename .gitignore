@@ -19,3 +19,5 @@ dist/
 
 # Build and cache
 .DS_Store
+
+backend/migrate_data.py
