@@ -4,6 +4,12 @@ A full-stack web application designed to help job seekers manage, organize, and 
 
 JobTrack provides a centralized dashboard where users can track application statuses, monitor upcoming interviews, analyze application progress, and manage their job search efficiently.
 
+## 🌐 Live Demo
+
+- **Frontend:** https://job-track-portfolio-6uh6.vercel.app/
+- **Backend API:** https://jobtrack-portfolio-ridy.onrender.com/
+- **API Documentation:** https://jobtrack-portfolio-ridy.onrender.com/docs
+
 ## Features
 
 - **User Authentication:** Secure signup and login functionality.
