@@ -122,9 +122,9 @@ pip install -r requirements.txt
 
 Create a .env file inside the backend folder with:
 
-SECRET_KEY=your_secret_key
-RESEND_API_KEY=your_resend_api_key
-FROM_EMAIL=your_verified_sender_email
+SECRET_KEY=AWaS9t2T3ezhzdp069y3gH6ZPhtSsy37TyKhdzJaHLhbwiDn1ka5ZNO5JWlo08pc
+RESEND_API_KEY=your_resend_api_key_here
+FROM_EMAIL=onboarding@resend.dev
 
 Never upload your actual .env file to GitHub.
 
